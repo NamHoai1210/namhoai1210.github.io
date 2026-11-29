@@ -29,21 +29,25 @@
 <main>
   <h1>Privacy Policy</h1>
   <p class="meta">Mindrop: Flashcards &amp; Study (Android, package <code>io.github.namhoai1210.mindrop</code>)<br>
-  Effective date: November 1, 2026</p>
+  Effective date: November 29, 2026</p>
   <nav><a href="#en">English</a><a href="#vi">Tiếng Việt</a></nav>
 
   <section id="en">
-  <p>This policy explains what information the Mindrop app ("the app", "we") handles, why, and the choices you have. Mindrop is built so that your study content stays on your device. We do not run a server that stores your notes, decks or study history.</p>
+  <p>This policy explains what information the Mindrop app ("the app", "we") handles, why, and the choices you have. Mindrop is made for learners of all ages, including children under 13 in its kid mode, which a parent sets up. Study content stays on your device. We do not run a server that stores your notes, decks, study history or family profiles, and the app has no account.</p>
 
   <h2>1. Information stored only on your device</h2>
-  <p>The following data is created by you and stored locally in the app's private storage. We never receive it:</p>
+  <p>The following data is created in the app and stored in its private storage. We never receive it:</p>
   <ul>
     <li>Notes, flashcards, decks, tags and study/review history.</li>
     <li>Photos you take or pick, and audio you record, to attach to a note.</li>
     <li>Settings, themes, reminders, in-app coins and game progress.</li>
+    <li><strong>Family profiles</strong>, if a parent turns on kid mode: for each child a nickname, birth year, school level and avatar, and that child's own decks, study history, coins and settings.</li>
+    <li>The birth year you give when you say you will use the app yourself. Only the year is kept.</li>
+    <li>The parent PIN, the answers to the security questions and any child PIN, kept only as salted hashes. The PINs themselves are never stored.</li>
     <li>Files you import (CSV, TSV, XLSX and similar) or export. These are only read or written when you choose a file.</li>
   </ul>
-  <p>Uninstalling the app or clearing its data deletes all of this permanently. Make an export first if you want to keep a copy.</p>
+  <p>If you unlock the parent area with your fingerprint or screen lock, Android does the check. The app only learns whether it succeeded and never receives biometric data.</p>
+  <p>Uninstalling the app or clearing its data deletes what is on the device. Android's own backup may keep a copy of some settings (section 6).</p>
 
   <h2>2. Device permissions</h2>
   <div class="wrap"><table>
@@ -51,62 +55,73 @@
     <tr><td>Camera / Photos</td><td>Attaching a picture you choose to a note.</td></tr>
     <tr><td>Microphone</td><td>Recording audio for a note, only while you tap record.</td></tr>
     <tr><td>Notifications</td><td>Study reminders scheduled on your device.</td></tr>
-    <tr><td>Internet</td><td>Showing ads and, if you enable it, the optional AI feature below.</td></tr>
+    <tr><td>Biometric</td><td>Optionally opening the parent area.</td></tr>
+    <tr><td>Internet</td><td>Rewarded ads, the deck shop and, if you use it, Google Drive backup.</td></tr>
   </table></div>
-  <p>Every permission is optional. You can refuse it or revoke it in Android settings; only the related feature stops working.</p>
+  <p>You can refuse or revoke any permission Android asks you for; only the related feature stops working. The app does not ask for your location, contacts or phone number, and it removes the Android advertising ID permission.</p>
 
   <h2>3. Advertising (Google AdMob)</h2>
-  <p>The app shows banner ads on non-study screens and optional rewarded ads that you choose to watch for in-app coins. Ads are provided by Google AdMob. To serve and measure ads, the Google Mobile Ads SDK may collect and process:</p>
+  <p>The only ads in Mindrop are <strong>rewarded ads that you choose to watch</strong> for in-app coins. There are no banner or pop-up ads, and no ad appears while studying. Ads are provided by Google AdMob. When an ad is requested and shown, the Google Mobile Ads SDK collects and shares with Google, for advertising, analytics and fraud prevention:</p>
   <ul>
-    <li>Device identifiers such as the Android Advertising ID, and app instance identifiers;</li>
-    <li>IP address and approximate location derived from it;</li>
-    <li>Device and app information (model, OS version, language, app version);</li>
-    <li>Ad interactions (views, clicks) and diagnostic/crash data related to ads.</li>
+    <li>IP address, which can be used to estimate general location;</li>
+    <li>Interactions with the app and the ad (such as app launch, taps and video views);</li>
+    <li>Diagnostic information (such as crash logs and performance data);</li>
+    <li>Device identifiers other than the advertising ID, such as the app set ID.</li>
   </ul>
-  <p>This data is collected and handled by Google, not by us, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. See also <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
-  <p><strong>Consent.</strong> Where required by law (for example in the EEA, the UK and Switzerland, and certain US states), the app asks for your consent through Google's User Messaging Platform before personalized ads are shown. You can change your choice at any time from the privacy options in the app's Settings. You can also reset or delete your Advertising ID, or opt out of personalized ads, in Android Settings &rarr; Privacy &rarr; Ads.</p>
+  <p>Mindrop does not request the Android advertising ID. The data is encrypted in transit. It is handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; see also <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. The app starts the ad SDK only when you choose to watch an ad.</p>
 
-  <h2>4. Optional AI feature</h2>
-  <p>AI is off by default. There are two ways to use it:</p>
+  <h2>4. Ads and children</h2>
   <ul>
-    <li><strong>Your own Gemini API key.</strong> If you save a key, the app sends the note fields you select directly from your device to Google's Gemini API (<code>generativelanguage.googleapis.com</code>) over HTTPS, using your key. That content is processed under the terms of your own Google account and the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms</a>. Your key is stored encrypted with Android Keystore, is never included in backups or exports, and is never sent to us. You can delete it in Settings at any time.</li>
-    <li><strong>External AI via file.</strong> The app can create a prompt that you copy into any AI service yourself, then import the result as a file. In this case the app sends nothing; what you paste into another service is governed by that service's policy.</li>
+    <li><strong>While kid mode is on, or while the user's age is not known</strong>, every ad on the device, also one a parent watches, is requested as child-directed, rated for general audiences and not personalised. No consent form is shown for these ads.</li>
+    <li><strong>Ages 13 to 17</strong> (counted from the birth year, using the youngest age it allows): ads are requested as for users under the age of consent, rated no higher than Teen and not personalised.</li>
+    <li><strong>Adults:</strong> ads are rated no higher than Teen. Where the law requires it, the app asks for consent through Google's User Messaging Platform before personalised ads, and you can change that choice in Settings.</li>
   </ul>
+  <p>A child is asked before an ad plays. The app never makes a child watch an ad in order to study.</p>
 
-  <h2>5. What we do not do</h2>
+  <h2>5. Children's information</h2>
+  <p>Only a parent can set up kid mode and add a child. What the app keeps about a child (section 1) stays on the device and is not sent to us. It leaves the device only if the parent backs it up or exports it (sections 6 and 9), and when an ad is shown, Google receives the technical data in section 3 under the child-directed settings of section 4. The app has no chat, no social features and no way for a child to publish or send personal information to others.</p>
+  <p><strong>Parents' choices.</strong> A parent can see and change a child's profile, delete a child with all their data, turn kid mode off, or delete all data on the device. Because we hold none of this data, these actions in the app are how it is viewed, corrected and deleted. For questions or a request about data Google received through ads, contact us (section 13).</p>
+
+  <h2>6. Backups</h2>
   <ul>
-    <li>We do not require an account and do not collect your name, email or contacts.</li>
-    <li>We do not sell your personal information.</li>
-    <li>We do not use your notes or study content for advertising.</li>
+    <li><strong>Google Drive backup</strong> is optional and started or turned on by you. The backup goes to the app's hidden folder in <em>your own</em> Google Drive; the app can reach no other file there. With kid mode, it contains the whole family: every profile's study data and media, the children's profile details, and the hashed PINs and security answers. We cannot see it. You can delete it in the app or from your Google Drive settings.</li>
+    <li><strong>Backup files</strong> that you create or share contain the same kinds of data. Keep them somewhere safe.</li>
+    <li><strong>Android's automatic backup</strong>, if it is on for your device, may keep in your Google account the app's small preference files (for example what the home-screen widget shows, texts of scheduled reminders and ad consent settings) and the coin record of the main profile. It does not include the app's secure keys, your study database, your media or the family store.</li>
   </ul>
 
-  <h2>6. Data sharing summary</h2>
-  <p>Data leaves your device only in these cases: ad-related data processed by Google AdMob (section 3), content you choose to send to Gemini with your own key (section 4), and files you choose to export or share.</p>
+  <h2>7. Deck shop</h2>
+  <p>The shop downloads its list and decks from a website hosted on GitHub Pages. As with any download, GitHub receives your IP address and basic request details. The app sends no information about you or your study. Sharing a deck uses Android's share sheet and sends only the file, to the target you choose.</p>
 
-  <h2>7. Security</h2>
-  <p>Data in transit to Google uses HTTPS. Local data lives in the app's private storage, which other apps cannot read. No method of storage or transmission is completely secure, but we limit what leaves your device to the cases above.</p>
+  <h2>8. Read aloud and AI through a file</h2>
+  <p>Reading text aloud uses your device's own text-to-speech engine, under that provider's terms.</p>
+  <p>Mindrop does not call any AI service. In the grown-up part of the app you can create a prompt, copy it into an AI service of your choice yourself, and import the result as a file. What you paste into another service is governed by that service's policy.</p>
 
-  <h2>8. Children</h2>
-  <p>The app is not directed to children under 13 and we do not knowingly collect personal information from them. If you believe a child has provided information through ads in the app, contact us and we will help.</p>
+  <h2>9. When data leaves your device</h2>
+  <p>Only in these cases: data processed by Google AdMob when you choose to watch an ad (sections 3 and 4); backups you make to your Google Drive or as a file, and Android's automatic backup (section 6); downloads from the deck shop (section 7); and files, prompts or decks you copy, export or share yourself (section 8). We do not sell personal information, do not use study content for advertising, and do not collect names, email addresses or contacts through the app.</p>
 
-  <h2>9. Your rights</h2>
-  <p>Because we hold no personal data on our own servers, your study data is fully under your control on the device: you can edit, export or delete it in the app. For ad data held by Google, use your Google account and Android ad settings, or the in-app privacy options. You may contact us with any privacy request.</p>
+  <h2>10. Security</h2>
+  <p>Network connections use HTTPS. Local data lives in the app's private storage, which other apps cannot read. No method of storage or transmission is completely secure, but we limit what leaves your device to the cases above. The parent PIN keeps a child out of the grown-up part of the app; it is not encryption of the stored data.</p>
 
-  <h2>10. Changes</h2>
+  <h2>11. Your rights</h2>
+  <p>Because we hold no personal data on our own servers, your data is under your control on the device: you can edit, export or delete it in the app. For ad data held by Google, use Google's privacy tools, your Android ad settings or the in-app privacy options. You may contact us with any privacy request.</p>
+
+  <h2>12. Changes</h2>
   <p>We may update this policy when the app changes. The new version will be posted on this page with a new effective date.</p>
 
-  <h2>11. Contact</h2>
+  <h2>13. Contact</h2>
   <p>Email: <a href="mailto:nam.ch1210@gmail.com">nam.ch1210@gmail.com</a></p>
   </section>
 
   <section id="vi">
   <h2>Tóm tắt bằng tiếng Việt</h2>
   <ul>
-    <li>Ghi chú, thẻ, bộ thẻ, lịch sử học, ảnh, ghi âm và cài đặt chỉ lưu trên máy bạn. Chúng tôi không có server lưu dữ liệu học của bạn. Gỡ app hoặc xoá dữ liệu app sẽ xoá toàn bộ.</li>
-    <li>Quyền camera, ảnh, micro, thông báo đều tuỳ chọn và chỉ dùng cho tính năng tương ứng.</li>
-    <li>App hiển thị quảng cáo Google AdMob (banner và quảng cáo có thưởng tự nguyện). Google có thể thu thập Advertising ID, địa chỉ IP, thông tin thiết bị và tương tác quảng cáo theo <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>. Ở nơi luật yêu cầu, app xin đồng ý trước khi hiển thị quảng cáo cá nhân hoá; bạn đổi lựa chọn trong Cài đặt của app.</li>
-    <li>AI là tuỳ chọn. Nếu bạn lưu key Gemini của mình, nội dung field bạn chọn được gửi thẳng từ máy tới Google bằng key đó. Key được mã hoá trên máy và không gửi cho chúng tôi. Nếu dùng AI bên ngoài qua file, app không gửi gì đi.</li>
-    <li>Không cần tài khoản, không bán dữ liệu, không dành cho trẻ dưới 13 tuổi.</li>
+    <li>Mindrop dành cho mọi lứa tuổi, gồm cả trẻ dưới 13 tuổi trong chế độ trẻ do bố mẹ thiết lập. Không cần tài khoản. Chúng tôi không có server lưu dữ liệu học hay hồ sơ gia đình.</li>
+    <li>Chỉ lưu trên máy: ghi chú, thẻ, lịch sử học, ảnh, ghi âm, cài đặt; với chế độ trẻ là biệt danh, năm sinh, cấp học, avatar và dữ liệu học của từng trẻ. Mã PIN và câu trả lời bảo mật chỉ lưu dạng băm có muối. App không nhận dữ liệu vân tay.</li>
+    <li>Quảng cáo duy nhất là quảng cáo có thưởng mà bạn tự chọn xem (Google AdMob). Google nhận địa chỉ IP (suy ra vị trí gần đúng), tương tác, thông tin chẩn đoán và mã định danh thiết bị như app set ID, theo <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>. App không dùng mã định danh quảng cáo (advertising ID).</li>
+    <li>Khi chế độ trẻ đang bật hoặc chưa rõ tuổi: mọi quảng cáo trên máy được đánh dấu dành cho trẻ em, mức phù hợp mọi lứa tuổi, không cá nhân hoá, không hiện hộp xin đồng ý. Từ 13 đến 17 tuổi: không cá nhân hoá, tối đa mức Teen. Người lớn: tối đa mức Teen; nơi luật yêu cầu thì app xin đồng ý trước khi cá nhân hoá.</li>
+    <li>Chỉ bố mẹ thêm được hồ sơ trẻ. Bố mẹ xem, sửa, xoá hồ sơ trẻ hoặc xoá toàn bộ dữ liệu ngay trong app. App không có trò chuyện hay tính năng mạng xã hội.</li>
+    <li>Sao lưu Google Drive là tuỳ chọn, nằm trong thư mục ẩn của app trên Drive của chính bạn; khi có chế độ trẻ, bản sao lưu chứa dữ liệu cả gia đình, kể cả mã PIN đã băm. Sao lưu tự động của Android có thể giữ các tệp cài đặt nhỏ (ví dụ nội dung widget, lời nhắc đã hẹn, lựa chọn quảng cáo) và sổ xu của hồ sơ chính, không gồm dữ liệu học, ảnh, âm thanh hay hồ sơ gia đình.</li>
+    <li>Cửa hàng bộ thẻ tải từ GitHub Pages nên GitHub nhận địa chỉ IP. Đọc to dùng bộ đọc của máy. App không gọi dịch vụ AI nào; ở phần người lớn bạn có thể tự chép prompt sang ứng dụng AI khác rồi nhập tệp kết quả.</li>
     <li>Liên hệ: <a href="mailto:nam.ch1210@gmail.com">nam.ch1210@gmail.com</a></li>
   </ul>
   </section>
