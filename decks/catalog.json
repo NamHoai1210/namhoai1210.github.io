@@ -1,10 +1,13 @@
 {
   "catalog": {
     "format": "mindrop-deck-catalog",
-    "formatVersion": 1,
-    "publishedAt": "2026-11-25T18:57:24.331Z",
+    "formatVersion": 2,
+    "publishedAt": "2026-12-01T12:59:02.442Z",
     "decks": [
       {
+        "audience": "ADULT",
+        "ageLevel": "TEEN",
+        "category": "OTHER",
         "productId": "academic-nawl",
         "packageId": "nawl-1.2",
         "title": {
@@ -31,6 +34,90 @@
         ]
       },
       {
+        "audience": "KID",
+        "ageLevel": "PRESCHOOL",
+        "category": "SCIENCE",
+        "productId": "animals-near",
+        "packageId": "mindrop-animals-vi-near",
+        "title": {
+          "en": "Animals around us",
+          "vi": "Động vật xung quanh bé"
+        },
+        "description": {
+          "en": "40 animals for preschool children: hear the name (in Vietnamese), tap the picture. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
+          "vi": "40 con vật cho trẻ mầm non: nghe tên, chọn hình. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
+        },
+        "price": 0,
+        "contentVersion": 1,
+        "noteCount": 40,
+        "relationCount": 0,
+        "mediaBytes": 16845996,
+        "packagePath": "animals-near-v1.mindeck",
+        "packageBytes": 16920312,
+        "packageSha256": "b05793c83931c78ff726dae2893d96d8a4e00d1908db8c7e9416b24e7a2d2a57",
+        "coverPath": "animals-near-v1-cover.webp",
+        "coverSha256": "4f064ef0abe2de40e5d9eab3164e9d5d3459cc920ba1c9670485dd0cebbe6071",
+        "coverBytes": 15850,
+        "previewTerms": []
+      },
+      {
+        "audience": "KID",
+        "ageLevel": "PRESCHOOL",
+        "category": "SCIENCE",
+        "productId": "animals-water",
+        "packageId": "mindrop-animals-vi-water",
+        "title": {
+          "en": "Sea animals",
+          "vi": "Động vật dưới nước"
+        },
+        "description": {
+          "en": "20 animals for preschool children: hear the name (in Vietnamese), tap the picture. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
+          "vi": "20 con vật cho trẻ mầm non: nghe tên, chọn hình. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
+        },
+        "price": 0,
+        "contentVersion": 1,
+        "noteCount": 20,
+        "relationCount": 0,
+        "mediaBytes": 6334554,
+        "packagePath": "animals-water-v1.mindeck",
+        "packageBytes": 6368294,
+        "packageSha256": "a2bc95a61ca2596031b6717e05492d5c3906f95a3e8189d17ae7a91e95985b72",
+        "coverPath": "animals-water-v1-cover.webp",
+        "coverSha256": "d8d0583bccadde64cc673ba12b3b4563c91af73563717d6d4999e5995dffa2f7",
+        "coverBytes": 12910,
+        "previewTerms": []
+      },
+      {
+        "audience": "KID",
+        "ageLevel": "PRESCHOOL",
+        "category": "SCIENCE",
+        "productId": "animals-wild",
+        "packageId": "mindrop-animals-vi-wild",
+        "title": {
+          "en": "Wild animals",
+          "vi": "Động vật hoang dã"
+        },
+        "description": {
+          "en": "40 animals for preschool children: hear the name (in Vietnamese), tap the picture. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
+          "vi": "40 con vật cho trẻ mầm non: nghe tên, chọn hình. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
+        },
+        "price": 0,
+        "contentVersion": 1,
+        "noteCount": 40,
+        "relationCount": 0,
+        "mediaBytes": 20320654,
+        "packagePath": "animals-wild-v1.mindeck",
+        "packageBytes": 20395755,
+        "packageSha256": "f369b10c62a71e8fe1e87c2013d5e4a0201352eb813f835183b627c12b79d744",
+        "coverPath": "animals-wild-v1-cover.webp",
+        "coverSha256": "70bc64c7cea77ed1736510b14eeb5acd4ed506138fd70ad20bf705103e7b1f8d",
+        "coverBytes": 17642,
+        "previewTerms": []
+      },
+      {
+        "audience": "ADULT",
+        "ageLevel": "TEEN",
+        "category": "OTHER",
         "productId": "toeic-tsl",
         "packageId": "tsl-1.2",
         "title": {
@@ -58,5 +145,5 @@
       }
     ]
   },
-  "signature": "2cb40105ffd2b39f9b6f9ab08e76d2f34b77a8199af565cd361ac40372bce8248efa2e6bbef517aaaae889fe7914882ca8ba67ceff5aa1b63f3a8e1dc0fb690d"
+  "signature": "2d2cae565105c8a20060afea708dbdac9ad53f0781456a2b944a553a74f365b3fe7957c69681918ed29f891a0a846f06926675af432b7125ed89b84cfea0b802"
 }
