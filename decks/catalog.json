@@ -2,7 +2,7 @@
   "catalog": {
     "format": "mindrop-deck-catalog",
     "formatVersion": 2,
-    "publishedAt": "2026-12-01T12:59:02.442Z",
+    "publishedAt": "2026-12-02T04:50:25.109Z",
     "decks": [
       {
         "audience": "ADULT",
@@ -44,18 +44,18 @@
           "vi": "Động vật xung quanh bé"
         },
         "description": {
-          "en": "40 animals for preschool children: hear the name (in Vietnamese), tap the picture. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
-          "vi": "40 con vật cho trẻ mầm non: nghe tên, chọn hình. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
+          "en": "40 animals for preschool children: hear the name (in Vietnamese) and tap the picture, or see the picture and pick the name. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
+          "vi": "40 con vật cho trẻ mầm non: nghe tên chọn hình, nhìn hình chọn tên. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
         },
         "price": 0,
-        "contentVersion": 1,
+        "contentVersion": 2,
         "noteCount": 40,
         "relationCount": 0,
         "mediaBytes": 16845996,
-        "packagePath": "animals-near-v1.mindeck",
-        "packageBytes": 16920312,
-        "packageSha256": "b05793c83931c78ff726dae2893d96d8a4e00d1908db8c7e9416b24e7a2d2a57",
-        "coverPath": "animals-near-v1-cover.webp",
+        "packagePath": "animals-near-v2.mindeck",
+        "packageBytes": 16921006,
+        "packageSha256": "7dd6954247eee2583237a672a72705bd86a02af16b3be220f75954bf10d61b5d",
+        "coverPath": "animals-near-v2-cover.webp",
         "coverSha256": "4f064ef0abe2de40e5d9eab3164e9d5d3459cc920ba1c9670485dd0cebbe6071",
         "coverBytes": 15850,
         "previewTerms": []
@@ -71,18 +71,18 @@
           "vi": "Động vật dưới nước"
         },
         "description": {
-          "en": "20 animals for preschool children: hear the name (in Vietnamese), tap the picture. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
-          "vi": "20 con vật cho trẻ mầm non: nghe tên, chọn hình. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
+          "en": "20 animals for preschool children: hear the name (in Vietnamese) and tap the picture, or see the picture and pick the name. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
+          "vi": "20 con vật cho trẻ mầm non: nghe tên chọn hình, nhìn hình chọn tên. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
         },
         "price": 0,
-        "contentVersion": 1,
+        "contentVersion": 2,
         "noteCount": 20,
         "relationCount": 0,
         "mediaBytes": 6334554,
-        "packagePath": "animals-water-v1.mindeck",
-        "packageBytes": 6368294,
-        "packageSha256": "a2bc95a61ca2596031b6717e05492d5c3906f95a3e8189d17ae7a91e95985b72",
-        "coverPath": "animals-water-v1-cover.webp",
+        "packagePath": "animals-water-v2.mindeck",
+        "packageBytes": 6368595,
+        "packageSha256": "beb9743a532620082e83525f5a5c6f3ade34829d6cb02b13e8cdc3f3d8b946cc",
+        "coverPath": "animals-water-v2-cover.webp",
         "coverSha256": "d8d0583bccadde64cc673ba12b3b4563c91af73563717d6d4999e5995dffa2f7",
         "coverBytes": 12910,
         "previewTerms": []
@@ -98,18 +98,18 @@
           "vi": "Động vật hoang dã"
         },
         "description": {
-          "en": "40 animals for preschool children: hear the name (in Vietnamese), tap the picture. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
-          "vi": "40 con vật cho trẻ mầm non: nghe tên, chọn hình. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
+          "en": "40 animals for preschool children: hear the name (in Vietnamese) and tap the picture, or see the picture and pick the name. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
+          "vi": "40 con vật cho trẻ mầm non: nghe tên chọn hình, nhìn hình chọn tên. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
         },
         "price": 0,
-        "contentVersion": 1,
+        "contentVersion": 2,
         "noteCount": 40,
         "relationCount": 0,
         "mediaBytes": 20320654,
-        "packagePath": "animals-wild-v1.mindeck",
-        "packageBytes": 20395755,
-        "packageSha256": "f369b10c62a71e8fe1e87c2013d5e4a0201352eb813f835183b627c12b79d744",
-        "coverPath": "animals-wild-v1-cover.webp",
+        "packagePath": "animals-wild-v2.mindeck",
+        "packageBytes": 20396349,
+        "packageSha256": "fc78031a678cc55c06d6f2fdc2736b3bee030349cd2f071e31f3ab4e90461c14",
+        "coverPath": "animals-wild-v2-cover.webp",
         "coverSha256": "70bc64c7cea77ed1736510b14eeb5acd4ed506138fd70ad20bf705103e7b1f8d",
         "coverBytes": 17642,
         "previewTerms": []
@@ -145,5 +145,5 @@
       }
     ]
   },
-  "signature": "2d2cae565105c8a20060afea708dbdac9ad53f0781456a2b944a553a74f365b3fe7957c69681918ed29f891a0a846f06926675af432b7125ed89b84cfea0b802"
+  "signature": "b6a647a69b580dddb7d68fb5eda5f7ea4a28d009b893fd32696fc21eff5439795ee948740f1e5d57fdb9008f2f2b7ca307225a1a7042780608d4e5705b94b603"
 }
