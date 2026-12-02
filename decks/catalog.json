@@ -2,7 +2,7 @@
   "catalog": {
     "format": "mindrop-deck-catalog",
     "formatVersion": 2,
-    "publishedAt": "2026-12-02T04:50:25.109Z",
+    "publishedAt": "2026-12-02T07:15:25.728Z",
     "decks": [
       {
         "audience": "ADULT",
@@ -48,14 +48,14 @@
           "vi": "40 con vật cho trẻ mầm non: nghe tên chọn hình, nhìn hình chọn tên. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
         },
         "price": 0,
-        "contentVersion": 2,
+        "contentVersion": 3,
         "noteCount": 40,
         "relationCount": 0,
         "mediaBytes": 16845996,
-        "packagePath": "animals-near-v2.mindeck",
-        "packageBytes": 16921006,
-        "packageSha256": "7dd6954247eee2583237a672a72705bd86a02af16b3be220f75954bf10d61b5d",
-        "coverPath": "animals-near-v2-cover.webp",
+        "packagePath": "animals-near-v3.mindeck",
+        "packageBytes": 16920760,
+        "packageSha256": "d2487041c60e7c214c2d7de10bb0cf4b4c7acce97cf9974bf274f85df7bef475",
+        "coverPath": "animals-near-v3-cover.webp",
         "coverSha256": "4f064ef0abe2de40e5d9eab3164e9d5d3459cc920ba1c9670485dd0cebbe6071",
         "coverBytes": 15850,
         "previewTerms": []
@@ -75,14 +75,14 @@
           "vi": "20 con vật cho trẻ mầm non: nghe tên chọn hình, nhìn hình chọn tên. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
         },
         "price": 0,
-        "contentVersion": 2,
+        "contentVersion": 3,
         "noteCount": 20,
         "relationCount": 0,
         "mediaBytes": 6334554,
-        "packagePath": "animals-water-v2.mindeck",
-        "packageBytes": 6368595,
-        "packageSha256": "beb9743a532620082e83525f5a5c6f3ade34829d6cb02b13e8cdc3f3d8b946cc",
-        "coverPath": "animals-water-v2-cover.webp",
+        "packagePath": "animals-water-v3.mindeck",
+        "packageBytes": 6368456,
+        "packageSha256": "3b0bcebe1c249bfeecf3eede5169ff3f974035473a77ab7e6f44a8728192342e",
+        "coverPath": "animals-water-v3-cover.webp",
         "coverSha256": "d8d0583bccadde64cc673ba12b3b4563c91af73563717d6d4999e5995dffa2f7",
         "coverBytes": 12910,
         "previewTerms": []
@@ -102,14 +102,14 @@
           "vi": "40 con vật cho trẻ mầm non: nghe tên chọn hình, nhìn hình chọn tên. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
         },
         "price": 0,
-        "contentVersion": 2,
+        "contentVersion": 3,
         "noteCount": 40,
         "relationCount": 0,
         "mediaBytes": 20320654,
-        "packagePath": "animals-wild-v2.mindeck",
-        "packageBytes": 20396349,
-        "packageSha256": "fc78031a678cc55c06d6f2fdc2736b3bee030349cd2f071e31f3ab4e90461c14",
-        "coverPath": "animals-wild-v2-cover.webp",
+        "packagePath": "animals-wild-v3.mindeck",
+        "packageBytes": 20396056,
+        "packageSha256": "61401973071c40897961648ca95ac8ce071bd02f6470026ae1b58bb9159388ef",
+        "coverPath": "animals-wild-v3-cover.webp",
         "coverSha256": "70bc64c7cea77ed1736510b14eeb5acd4ed506138fd70ad20bf705103e7b1f8d",
         "coverBytes": 17642,
         "previewTerms": []
@@ -145,5 +145,5 @@
       }
     ]
   },
-  "signature": "b6a647a69b580dddb7d68fb5eda5f7ea4a28d009b893fd32696fc21eff5439795ee948740f1e5d57fdb9008f2f2b7ca307225a1a7042780608d4e5705b94b603"
+  "signature": "aaa70c8c7273ea94cf2ca00c4635b5c366b408975e52ec6f4d986474821dba7e049a42f103eace15de4f7372da875cdc90ece74a847217cd407ba19d850d280a"
 }
