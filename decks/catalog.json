@@ -2,7 +2,7 @@
   "catalog": {
     "format": "mindrop-deck-catalog",
     "formatVersion": 2,
-    "publishedAt": "2026-12-02T07:15:25.728Z",
+    "publishedAt": "2026-12-02T07:57:57.420Z",
     "decks": [
       {
         "audience": "ADULT",
@@ -31,7 +31,8 @@
           "ecology",
           "migration",
           "philosopher"
-        ]
+        ],
+        "language": "en"
       },
       {
         "audience": "KID",
@@ -58,7 +59,9 @@
         "coverPath": "animals-near-v3-cover.webp",
         "coverSha256": "4f064ef0abe2de40e5d9eab3164e9d5d3459cc920ba1c9670485dd0cebbe6071",
         "coverBytes": 15850,
-        "previewTerms": []
+        "previewTerms": [],
+        "language": "vi",
+        "updatesFrom": 3
       },
       {
         "audience": "KID",
@@ -85,7 +88,9 @@
         "coverPath": "animals-water-v3-cover.webp",
         "coverSha256": "d8d0583bccadde64cc673ba12b3b4563c91af73563717d6d4999e5995dffa2f7",
         "coverBytes": 12910,
-        "previewTerms": []
+        "previewTerms": [],
+        "language": "vi",
+        "updatesFrom": 3
       },
       {
         "audience": "KID",
@@ -112,7 +117,9 @@
         "coverPath": "animals-wild-v3-cover.webp",
         "coverSha256": "70bc64c7cea77ed1736510b14eeb5acd4ed506138fd70ad20bf705103e7b1f8d",
         "coverBytes": 17642,
-        "previewTerms": []
+        "previewTerms": [],
+        "language": "vi",
+        "updatesFrom": 3
       },
       {
         "audience": "ADULT",
@@ -141,9 +148,10 @@
           "memo",
           "reservation",
           "vacation"
-        ]
+        ],
+        "language": "en"
       }
     ]
   },
-  "signature": "aaa70c8c7273ea94cf2ca00c4635b5c366b408975e52ec6f4d986474821dba7e049a42f103eace15de4f7372da875cdc90ece74a847217cd407ba19d850d280a"
+  "signature": "4b2554e37043ce0cad75b0702a25f8194e5d36d5aeecd7313cd2cdaefd168051e9bff8e744a7d3d957b9573f843de8b21a9e0811e36deb544d43beaed9e16501"
 }
