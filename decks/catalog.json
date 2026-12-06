@@ -2,7 +2,7 @@
   "catalog": {
     "format": "mindrop-deck-catalog",
     "formatVersion": 3,
-    "publishedAt": "2026-12-05T04:45:18.199Z",
+    "publishedAt": "2026-12-06T09:33:22.123Z",
     "decks": [
       {
         "audience": "ADULT",
@@ -36,13 +36,42 @@
       },
       {
         "audience": "KID",
+        "ageLevel": "PRIMARY",
+        "category": "LANGUAGE",
+        "productId": "animals-english",
+        "packageId": "mindrop-animals-english",
+        "title": {
+          "en": "Common Animal English",
+          "vi": "Common Animal English"
+        },
+        "description": {
+          "en": "100 common animals, learn the English word with its Vietnamese meaning: see the picture and choose the word, or hear the word and choose the picture. Three groups: wild animal, sea animal, animal around us. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
+          "vi": "100 con vật thường gặp, học từ tiếng Anh với nghĩa tiếng Việt: nhìn hình chọn từ, nghe từ chọn hình. Gồm ba nhóm: wild animal, sea animal, animal around us. Ảnh thật từ Wikimedia Commons, tác giả và giấy phép: https://namhoai1210.github.io/decks/credits-animals.html"
+        },
+        "price": 0,
+        "contentVersion": 1,
+        "updatesFrom": 1,
+        "noteCount": 100,
+        "relationCount": 0,
+        "mediaBytes": 43669888,
+        "packagePath": "animals-english-v1.mindeck",
+        "packageBytes": 78238,
+        "packageSha256": "c2c0e8a0991a00eac1a6d3d8617621cbe9c58f8713c578545d591e1645ae9eb1",
+        "language": "en",
+        "coverPath": "animals-english-v1-cover.webp",
+        "coverSha256": "ef118ff1dab5bc08e1efca195d01bd7f6d1c5e89582f12b0e2b690b2681cf0a4",
+        "coverBytes": 31736,
+        "previewTerms": []
+      },
+      {
+        "audience": "KID",
         "ageLevel": "PRESCHOOL",
         "category": "SCIENCE",
         "productId": "animals-near",
         "packageId": "mindrop-animals-vi-near",
         "title": {
-          "en": "Animals around us",
-          "vi": "Động vật xung quanh bé"
+          "vi": "Động vật xung quanh bé",
+          "en": "Động vật xung quanh bé"
         },
         "description": {
           "en": "40 animals for preschool children: hear the name (in Vietnamese) and tap the picture, or see the picture and pick the name. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
@@ -70,8 +99,8 @@
         "productId": "animals-water",
         "packageId": "mindrop-animals-vi-water",
         "title": {
-          "en": "Sea animals",
-          "vi": "Động vật dưới nước"
+          "vi": "Động vật dưới nước",
+          "en": "Động vật dưới nước"
         },
         "description": {
           "en": "20 animals for preschool children: hear the name (in Vietnamese) and tap the picture, or see the picture and pick the name. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
@@ -99,8 +128,8 @@
         "productId": "animals-wild",
         "packageId": "mindrop-animals-vi-wild",
         "title": {
-          "en": "Wild animals",
-          "vi": "Động vật hoang dã"
+          "vi": "Động vật hoang dã",
+          "en": "Động vật hoang dã"
         },
         "description": {
           "en": "40 animals for preschool children: hear the name (in Vietnamese) and tap the picture, or see the picture and pick the name. Photos from Wikimedia Commons, authors and licences: https://namhoai1210.github.io/decks/credits-animals.html",
@@ -656,5 +685,5 @@
       }
     ]
   },
-  "signature": "38bbeb041ab650074258817f40b811a2aa62c92b265e56ce006a64da8165c5f85684f607cf11cc145dfbe6b81434eb0545337017ffd68babd2462e0d73fef500"
+  "signature": "5670907a436aa74d5f11b15cc7597b7e839fcc967e70cd6a09e9e1b4c1e9cde14c0508c0b20ee23e1f08fa037233eef9226401abc56835882fb586a7aae85009"
 }
