@@ -2,7 +2,7 @@
   "catalog": {
     "format": "mindrop-deck-catalog",
     "formatVersion": 3,
-    "publishedAt": "2026-12-21T06:26:26.657Z",
+    "publishedAt": "2026-12-21T06:26:31.103Z",
     "decks": [
       {
         "audience": "ADULT",
@@ -1577,6 +1577,181 @@
         "audience": "KID",
         "ageLevel": "PRIMARY",
         "category": "LANGUAGE",
+        "productId": "picture-words-space-es",
+        "packageId": "mindrop-picture-words-space-es",
+        "title": {
+          "en": "Picture Words: Space (Spanish meanings)",
+          "es": "Inglés con dibujos: el espacio"
+        },
+        "description": {
+          "en": "24 words about space, the Sun and the planets for kids: see the picture and choose the English word, or hear the word and choose the picture. Spanish meanings and US IPA. Pictures from Wikimedia Commons (CC BY, CC BY-SA and public domain), credits: https://namhoai1210.github.io/decks/credits-dinosaurs-space.html",
+          "es": "24 palabras sobre el espacio, el Sol y los planetas para niños, con imágenes, IPA estadounidense y significados en español."
+        },
+        "price": 0,
+        "contentVersion": 1,
+        "noteCount": 24,
+        "relationCount": 0,
+        "mediaBytes": 2536276,
+        "packagePath": "picture-words-space-es-v1.mindeck",
+        "packageBytes": 8277,
+        "packageSha256": "ac908c14c95f9b64f727bf1973a060075b74453444b946c12569b763df780df8",
+        "language": "en",
+        "meaningLanguage": "es",
+        "group": "picture-words-space",
+        "coverPath": "picture-words-space-es-v1-cover.webp",
+        "coverSha256": "f9ef5b3cc01e45b746ee8c7fb6237795b790383af7bc318400fd0a79b811b2c8",
+        "coverBytes": 22108,
+        "previewTerms": [
+          "sun",
+          "earth",
+          "saturn",
+          "rocket"
+        ]
+      },
+      {
+        "audience": "KID",
+        "ageLevel": "PRIMARY",
+        "category": "LANGUAGE",
+        "productId": "picture-words-space-id",
+        "packageId": "mindrop-picture-words-space-id",
+        "title": {
+          "en": "Picture Words: Space (Indonesian meanings)",
+          "id": "Kata Bergambar Inggris: luar angkasa"
+        },
+        "description": {
+          "en": "24 words about space, the Sun and the planets for kids: see the picture and choose the English word, or hear the word and choose the picture. Indonesian meanings and US IPA. Pictures from Wikimedia Commons (CC BY, CC BY-SA and public domain), credits: https://namhoai1210.github.io/decks/credits-dinosaurs-space.html",
+          "id": "24 kata tentang luar angkasa, Matahari, dan planet untuk anak-anak, dengan gambar, IPA Amerika, dan arti bahasa Indonesia."
+        },
+        "price": 0,
+        "contentVersion": 1,
+        "noteCount": 24,
+        "relationCount": 0,
+        "mediaBytes": 2536276,
+        "packagePath": "picture-words-space-id-v1.mindeck",
+        "packageBytes": 8254,
+        "packageSha256": "37992dfd7b350dfa9ea02d9d31c9e0cdae19d2f6b7fa5e0288bc2745acc313be",
+        "language": "en",
+        "meaningLanguage": "id",
+        "group": "picture-words-space",
+        "coverPath": "picture-words-space-id-v1-cover.webp",
+        "coverSha256": "f9ef5b3cc01e45b746ee8c7fb6237795b790383af7bc318400fd0a79b811b2c8",
+        "coverBytes": 22108,
+        "previewTerms": [
+          "sun",
+          "earth",
+          "saturn",
+          "rocket"
+        ]
+      },
+      {
+        "audience": "KID",
+        "ageLevel": "PRIMARY",
+        "category": "LANGUAGE",
+        "productId": "picture-words-space-ja",
+        "packageId": "mindrop-picture-words-space-ja",
+        "title": {
+          "en": "Picture Words: Space (Japanese meanings)",
+          "ja": "えいごのことば: うちゅう"
+        },
+        "description": {
+          "en": "24 words about space, the Sun and the planets for kids: see the picture and choose the English word, or hear the word and choose the picture. Japanese meanings and US IPA. Pictures from Wikimedia Commons (CC BY, CC BY-SA and public domain), credits: https://namhoai1210.github.io/decks/credits-dinosaurs-space.html",
+          "ja": "宇宙、太陽、惑星に関する24語。絵を見て英単語を選ぶ、または英語を聞いて絵を選ぶ練習ができます。米国式IPAと日本語の意味付き。"
+        },
+        "price": 0,
+        "contentVersion": 1,
+        "noteCount": 24,
+        "relationCount": 0,
+        "mediaBytes": 2536276,
+        "packagePath": "picture-words-space-ja-v1.mindeck",
+        "packageBytes": 8425,
+        "packageSha256": "b18ce0f9be33523779838338c6582dd0a666317d2e25d0b56a929960f1efeefc",
+        "language": "en",
+        "meaningLanguage": "ja",
+        "group": "picture-words-space",
+        "coverPath": "picture-words-space-ja-v1-cover.webp",
+        "coverSha256": "f9ef5b3cc01e45b746ee8c7fb6237795b790383af7bc318400fd0a79b811b2c8",
+        "coverBytes": 22108,
+        "previewTerms": [
+          "sun",
+          "earth",
+          "saturn",
+          "rocket"
+        ]
+      },
+      {
+        "audience": "KID",
+        "ageLevel": "PRIMARY",
+        "category": "LANGUAGE",
+        "productId": "picture-words-space-ko",
+        "packageId": "mindrop-picture-words-space-ko",
+        "title": {
+          "en": "Picture Words: Space (Korean meanings)",
+          "ko": "그림 영어 단어: 우주"
+        },
+        "description": {
+          "en": "24 words about space, the Sun and the planets for kids: see the picture and choose the English word, or hear the word and choose the picture. Korean meanings and US IPA. Pictures from Wikimedia Commons (CC BY, CC BY-SA and public domain), credits: https://namhoai1210.github.io/decks/credits-dinosaurs-space.html",
+          "ko": "우주와 태양, 행성에 관한 24개 단어입니다. 그림을 보고 영어 단어를 고르거나 영어를 듣고 그림을 고를 수 있으며 미국식 IPA와 한국어 뜻을 제공합니다."
+        },
+        "price": 0,
+        "contentVersion": 1,
+        "noteCount": 24,
+        "relationCount": 0,
+        "mediaBytes": 2536276,
+        "packagePath": "picture-words-space-ko-v1.mindeck",
+        "packageBytes": 8379,
+        "packageSha256": "962de9ba5cd3bf80176312e12756e7f30e62db6e11bd5c2c4fb3260dc58f9ade",
+        "language": "en",
+        "meaningLanguage": "ko",
+        "group": "picture-words-space",
+        "coverPath": "picture-words-space-ko-v1-cover.webp",
+        "coverSha256": "f9ef5b3cc01e45b746ee8c7fb6237795b790383af7bc318400fd0a79b811b2c8",
+        "coverBytes": 22108,
+        "previewTerms": [
+          "sun",
+          "earth",
+          "saturn",
+          "rocket"
+        ]
+      },
+      {
+        "audience": "KID",
+        "ageLevel": "PRIMARY",
+        "category": "LANGUAGE",
+        "productId": "picture-words-space-vi",
+        "packageId": "mindrop-picture-words-space-vi",
+        "title": {
+          "en": "Picture Words: Space (Vietnamese meanings)",
+          "vi": "Từ tiếng Anh qua hình: vũ trụ"
+        },
+        "description": {
+          "en": "24 words about space, the Sun and the planets for kids: see the picture and choose the English word, or hear the word and choose the picture. Vietnamese meanings and US IPA. Pictures from Wikimedia Commons (CC BY, CC BY-SA and public domain), credits: https://namhoai1210.github.io/decks/credits-dinosaurs-space.html",
+          "vi": "24 từ về vũ trụ, Mặt Trời và các hành tinh cho bé; có hình minh hoạ, IPA Anh-Mỹ và nghĩa tiếng Việt."
+        },
+        "price": 0,
+        "contentVersion": 1,
+        "noteCount": 24,
+        "relationCount": 0,
+        "mediaBytes": 2536276,
+        "packagePath": "picture-words-space-vi-v1.mindeck",
+        "packageBytes": 8408,
+        "packageSha256": "33233bfaf9306867279577902e06d44e7b66535295ab7349ceb005435a3df631",
+        "language": "en",
+        "meaningLanguage": "vi",
+        "group": "picture-words-space",
+        "coverPath": "picture-words-space-vi-v1-cover.webp",
+        "coverSha256": "f9ef5b3cc01e45b746ee8c7fb6237795b790383af7bc318400fd0a79b811b2c8",
+        "coverBytes": 22108,
+        "previewTerms": [
+          "sun",
+          "earth",
+          "saturn",
+          "rocket"
+        ]
+      },
+      {
+        "audience": "KID",
+        "ageLevel": "PRIMARY",
+        "category": "LANGUAGE",
         "productId": "picture-words-vehicles-es",
         "packageId": "mindrop-picture-words-vehicles-es",
         "title": {
@@ -2060,6 +2235,37 @@
           "1ad35931b82e3736dddbb05849ec3b47289729ffe6e53da6a30315205db96bb5",
           "c74f08df7d5caff7d5845eaf63a643fc9fcdbcb1c2a3e98784378e2cf1770dd0",
           "1001983845bc5f750ca94f206023eda40ed05770562dde24c842601dc79c4ac2"
+        ]
+      },
+      {
+        "path": "media/215dfeea2cc4a0273767e909e28007967c6f2be4999113698172ef400454cb2d.zip",
+        "bytes": 2541434,
+        "sha256": "215dfeea2cc4a0273767e909e28007967c6f2be4999113698172ef400454cb2d",
+        "media": [
+          "df2a936bd9c0edc00426a2ccc5b198ac6b089afc00ffc995f0177d190737fd17",
+          "bb5bf7393ef2f1f6ea5b8e4f12c5782a9ce00bf9f8d98432b7a9250cc67435a9",
+          "e30ee9bc91e62b4fd30700501388a1297d43c6fbdf037575ea46d102be4463d0",
+          "e7ac30efa2ea47f860c966d7d90d68568f6407bbc43677ca357c40c9b409ba06",
+          "c9e06a08370065e43f3a6698d50f67c93792d3f064421bcc3c4e73b58d9212f9",
+          "5bed0832cc4ed749cfa6878b0bb6d796c4ff8f4465ab91f96df55aca7d1d68d0",
+          "4476ae95c870acc3972021f2dcd47dff2259be52e5894fc187a72a6e2767c7d8",
+          "ecb1bef249c2fbfb15f405db6cec1624faa6fd05fedf3d8ae2f96bb07696721b",
+          "9c4bcc164029e48d23dd5b4de28940bd2c242311c64729cd0e6923f7442f4d83",
+          "303a08a01b729335b9645ffe8b451412dd3e34e19ee9246ce130374cb9311c2d",
+          "3dba197ae548046b1001adb1666262a6f6cdb1c58f2a4e671f0ac46c5bba66ec",
+          "89e311cd76a711edf33d2ade791648caf883534e8a07e952680ceb81f294373c",
+          "95ea83a506fab653444f52ea30c1965160bd88514c3c68a43a40e398823001ac",
+          "7cc046f5b9b3bf49c7a334fcbcfc0e467468d35bf386158f93c35d7196099b09",
+          "674457ed972998a493d4467ed77e3bd1995ffc162763a203128f611aa9205203",
+          "2e89b406399ee6d94db11fe7d285772effadfb88dea92c3235965b8c4f8c411b",
+          "11798d57456f5540a3f5e1e2172e36de997f9fcad3c769a9322a4ec1cc4e8ebb",
+          "8f3f2b1be6b97c38f640cada99a55abf0fed1026e4b58b2708f00d72365c5c8c",
+          "19715f28100e6348cea6a0756f1813478a0d9702a5bd22ffacdd8d985936ec71",
+          "d99129b018b6e0a95fc3c519ef882d661cbb9a138f2031174a6802638726862a",
+          "5ef1f302a62f04387ede069c32f8848c893be37ed987d66630b627e7021d58ce",
+          "2be6ce4075d1ff34631e28646ccabd199fd8b83e23f6ea9995845496a5cba24b",
+          "e288efe80061eb57018312a6bceb5289f5097b1c558d3a8df7862d467b767b98",
+          "abf9c6c9b19709327922b04fb8ad3f60cb07acef50e1efeb841225d98886be6a"
         ]
       },
       {
@@ -2684,5 +2890,5 @@
       }
     ]
   },
-  "signature": "466b8670267d8a23cb0e6fc0224792b5c849fefc15cc69d7bba488c113976a6a9ec983addf88645707d39ff6bb282df2145cb74cd384280e2c0530201aa65401"
+  "signature": "be72bca9025eaf9a0da370ad1ea1cd39b622246aa5d7fda547d2ff64bcff64e9142f29ab5784fb0a478c1838fb123fc2f5ec7a142539aa9b31f1603561ce6303"
 }
