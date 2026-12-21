@@ -2,7 +2,7 @@
   "catalog": {
     "format": "mindrop-deck-catalog",
     "formatVersion": 3,
-    "publishedAt": "2026-12-21T06:45:18.862Z",
+    "publishedAt": "2026-12-21T06:45:36.779Z",
     "decks": [
       {
         "audience": "ADULT",
@@ -2938,5 +2938,5 @@
       }
     ]
   },
-  "signature": "92a0560b18d49c515fa380c2de07cca075a363adfa381472b3684a94b36d14d7ba5756a7f000e162eb139db348cf9a334947555f53f150f3827c265e4d5c3b08"
+  "signature": "e14ca72252bff89bafbdd3733ee09915abd47759ea86c2bf662b209359579de0ccf313e4bdb31cf3d63e09c9f28b8a6d518b3c4e8829447dbe031fff08e1d40e"
 }
