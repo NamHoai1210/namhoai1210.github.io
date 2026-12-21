@@ -2,7 +2,7 @@
   "catalog": {
     "format": "mindrop-deck-catalog",
     "formatVersion": 3,
-    "publishedAt": "2026-12-21T03:20:29.521Z",
+    "publishedAt": "2026-12-21T03:58:41.756Z",
     "decks": [
       {
         "audience": "ADULT",
@@ -343,6 +343,9 @@
         "language": "en",
         "meaningLanguage": "en",
         "group": "flags-capitals",
+        "coverPath": "flags-capitals-en-v1-cover.webp",
+        "coverSha256": "121f0eaec9c4181c5d4ec687fd12f4200dac45a11bb6837751889a797a1c3a57",
+        "coverBytes": 15270,
         "previewTerms": [
           "Japan",
           "Brazil",
@@ -377,6 +380,9 @@
         "language": "es",
         "meaningLanguage": "es",
         "group": "flags-capitals",
+        "coverPath": "flags-capitals-es-v1-cover.webp",
+        "coverSha256": "121f0eaec9c4181c5d4ec687fd12f4200dac45a11bb6837751889a797a1c3a57",
+        "coverBytes": 15270,
         "previewTerms": [
           "Japón",
           "Brasil",
@@ -411,6 +417,9 @@
         "language": "id",
         "meaningLanguage": "id",
         "group": "flags-capitals",
+        "coverPath": "flags-capitals-id-v1-cover.webp",
+        "coverSha256": "121f0eaec9c4181c5d4ec687fd12f4200dac45a11bb6837751889a797a1c3a57",
+        "coverBytes": 15270,
         "previewTerms": [
           "Jepang",
           "Brasil",
@@ -445,6 +454,9 @@
         "language": "ja",
         "meaningLanguage": "ja",
         "group": "flags-capitals",
+        "coverPath": "flags-capitals-ja-v1-cover.webp",
+        "coverSha256": "121f0eaec9c4181c5d4ec687fd12f4200dac45a11bb6837751889a797a1c3a57",
+        "coverBytes": 15270,
         "previewTerms": [
           "日本",
           "ブラジル",
@@ -479,6 +491,9 @@
         "language": "ko",
         "meaningLanguage": "ko",
         "group": "flags-capitals",
+        "coverPath": "flags-capitals-ko-v1-cover.webp",
+        "coverSha256": "121f0eaec9c4181c5d4ec687fd12f4200dac45a11bb6837751889a797a1c3a57",
+        "coverBytes": 15270,
         "previewTerms": [
           "일본",
           "브라질",
@@ -513,6 +528,9 @@
         "language": "vi",
         "meaningLanguage": "vi",
         "group": "flags-capitals",
+        "coverPath": "flags-capitals-vi-v1-cover.webp",
+        "coverSha256": "121f0eaec9c4181c5d4ec687fd12f4200dac45a11bb6837751889a797a1c3a57",
+        "coverBytes": 15270,
         "previewTerms": [
           "Nhật Bản",
           "Brazil",
@@ -544,6 +562,9 @@
         "language": "en",
         "meaningLanguage": "es",
         "group": "picture-words-body",
+        "coverPath": "picture-words-body-es-v1-cover.webp",
+        "coverSha256": "e7e44b794d20943c4cc82a731f27d38955c6961ab286840b8d5858064124a616",
+        "coverBytes": 10432,
         "previewTerms": [
           "eye",
           "nose",
@@ -575,6 +596,9 @@
         "language": "en",
         "meaningLanguage": "id",
         "group": "picture-words-body",
+        "coverPath": "picture-words-body-id-v1-cover.webp",
+        "coverSha256": "e7e44b794d20943c4cc82a731f27d38955c6961ab286840b8d5858064124a616",
+        "coverBytes": 10432,
         "previewTerms": [
           "eye",
           "nose",
@@ -606,6 +630,9 @@
         "language": "en",
         "meaningLanguage": "ja",
         "group": "picture-words-body",
+        "coverPath": "picture-words-body-ja-v1-cover.webp",
+        "coverSha256": "e7e44b794d20943c4cc82a731f27d38955c6961ab286840b8d5858064124a616",
+        "coverBytes": 10432,
         "previewTerms": [
           "eye",
           "nose",
@@ -637,6 +664,9 @@
         "language": "en",
         "meaningLanguage": "ko",
         "group": "picture-words-body",
+        "coverPath": "picture-words-body-ko-v1-cover.webp",
+        "coverSha256": "e7e44b794d20943c4cc82a731f27d38955c6961ab286840b8d5858064124a616",
+        "coverBytes": 10432,
         "previewTerms": [
           "eye",
           "nose",
@@ -668,6 +698,9 @@
         "language": "en",
         "meaningLanguage": "vi",
         "group": "picture-words-body",
+        "coverPath": "picture-words-body-vi-v1-cover.webp",
+        "coverSha256": "e7e44b794d20943c4cc82a731f27d38955c6961ab286840b8d5858064124a616",
+        "coverBytes": 10432,
         "previewTerms": [
           "eye",
           "nose",
@@ -699,6 +732,9 @@
         "language": "en",
         "meaningLanguage": "es",
         "group": "picture-words-colors-shapes",
+        "coverPath": "picture-words-colors-shapes-es-v1-cover.webp",
+        "coverSha256": "c2fecae2525802216b38922f2467259e081220d869dfd633eac3f8b2fc90e794",
+        "coverBytes": 8762,
         "previewTerms": [
           "red",
           "blue",
@@ -730,6 +766,9 @@
         "language": "en",
         "meaningLanguage": "id",
         "group": "picture-words-colors-shapes",
+        "coverPath": "picture-words-colors-shapes-id-v1-cover.webp",
+        "coverSha256": "c2fecae2525802216b38922f2467259e081220d869dfd633eac3f8b2fc90e794",
+        "coverBytes": 8762,
         "previewTerms": [
           "red",
           "blue",
@@ -761,6 +800,9 @@
         "language": "en",
         "meaningLanguage": "ja",
         "group": "picture-words-colors-shapes",
+        "coverPath": "picture-words-colors-shapes-ja-v1-cover.webp",
+        "coverSha256": "c2fecae2525802216b38922f2467259e081220d869dfd633eac3f8b2fc90e794",
+        "coverBytes": 8762,
         "previewTerms": [
           "red",
           "blue",
@@ -792,6 +834,9 @@
         "language": "en",
         "meaningLanguage": "ko",
         "group": "picture-words-colors-shapes",
+        "coverPath": "picture-words-colors-shapes-ko-v1-cover.webp",
+        "coverSha256": "c2fecae2525802216b38922f2467259e081220d869dfd633eac3f8b2fc90e794",
+        "coverBytes": 8762,
         "previewTerms": [
           "red",
           "blue",
@@ -823,6 +868,9 @@
         "language": "en",
         "meaningLanguage": "vi",
         "group": "picture-words-colors-shapes",
+        "coverPath": "picture-words-colors-shapes-vi-v1-cover.webp",
+        "coverSha256": "c2fecae2525802216b38922f2467259e081220d869dfd633eac3f8b2fc90e794",
+        "coverBytes": 8762,
         "previewTerms": [
           "red",
           "blue",
@@ -854,6 +902,9 @@
         "language": "en",
         "meaningLanguage": "es",
         "group": "picture-words-food",
+        "coverPath": "picture-words-food-es-v1-cover.webp",
+        "coverSha256": "10e360723a88c65398c696f581efd959c5e769558aa1aa7c7a0406e2f15d5b75",
+        "coverBytes": 8616,
         "previewTerms": [
           "bread",
           "egg",
@@ -885,6 +936,9 @@
         "language": "en",
         "meaningLanguage": "id",
         "group": "picture-words-food",
+        "coverPath": "picture-words-food-id-v1-cover.webp",
+        "coverSha256": "10e360723a88c65398c696f581efd959c5e769558aa1aa7c7a0406e2f15d5b75",
+        "coverBytes": 8616,
         "previewTerms": [
           "bread",
           "egg",
@@ -916,6 +970,9 @@
         "language": "en",
         "meaningLanguage": "ja",
         "group": "picture-words-food",
+        "coverPath": "picture-words-food-ja-v1-cover.webp",
+        "coverSha256": "10e360723a88c65398c696f581efd959c5e769558aa1aa7c7a0406e2f15d5b75",
+        "coverBytes": 8616,
         "previewTerms": [
           "bread",
           "egg",
@@ -947,6 +1004,9 @@
         "language": "en",
         "meaningLanguage": "ko",
         "group": "picture-words-food",
+        "coverPath": "picture-words-food-ko-v1-cover.webp",
+        "coverSha256": "10e360723a88c65398c696f581efd959c5e769558aa1aa7c7a0406e2f15d5b75",
+        "coverBytes": 8616,
         "previewTerms": [
           "bread",
           "egg",
@@ -978,6 +1038,9 @@
         "language": "en",
         "meaningLanguage": "vi",
         "group": "picture-words-food",
+        "coverPath": "picture-words-food-vi-v1-cover.webp",
+        "coverSha256": "10e360723a88c65398c696f581efd959c5e769558aa1aa7c7a0406e2f15d5b75",
+        "coverBytes": 8616,
         "previewTerms": [
           "bread",
           "egg",
@@ -1009,6 +1072,9 @@
         "language": "en",
         "meaningLanguage": "es",
         "group": "picture-words-fruits-vegetables",
+        "coverPath": "picture-words-fruits-vegetables-es-v1-cover.webp",
+        "coverSha256": "e535b7d2c3af149a68e2e502f1ef6b419c8e3eceabf986d36ac243e011933fbb",
+        "coverBytes": 10644,
         "previewTerms": [
           "apple",
           "banana",
@@ -1040,6 +1106,9 @@
         "language": "en",
         "meaningLanguage": "id",
         "group": "picture-words-fruits-vegetables",
+        "coverPath": "picture-words-fruits-vegetables-id-v1-cover.webp",
+        "coverSha256": "e535b7d2c3af149a68e2e502f1ef6b419c8e3eceabf986d36ac243e011933fbb",
+        "coverBytes": 10644,
         "previewTerms": [
           "apple",
           "banana",
@@ -1071,6 +1140,9 @@
         "language": "en",
         "meaningLanguage": "ja",
         "group": "picture-words-fruits-vegetables",
+        "coverPath": "picture-words-fruits-vegetables-ja-v1-cover.webp",
+        "coverSha256": "e535b7d2c3af149a68e2e502f1ef6b419c8e3eceabf986d36ac243e011933fbb",
+        "coverBytes": 10644,
         "previewTerms": [
           "apple",
           "banana",
@@ -1102,6 +1174,9 @@
         "language": "en",
         "meaningLanguage": "ko",
         "group": "picture-words-fruits-vegetables",
+        "coverPath": "picture-words-fruits-vegetables-ko-v1-cover.webp",
+        "coverSha256": "e535b7d2c3af149a68e2e502f1ef6b419c8e3eceabf986d36ac243e011933fbb",
+        "coverBytes": 10644,
         "previewTerms": [
           "apple",
           "banana",
@@ -1133,6 +1208,9 @@
         "language": "en",
         "meaningLanguage": "vi",
         "group": "picture-words-fruits-vegetables",
+        "coverPath": "picture-words-fruits-vegetables-vi-v1-cover.webp",
+        "coverSha256": "e535b7d2c3af149a68e2e502f1ef6b419c8e3eceabf986d36ac243e011933fbb",
+        "coverBytes": 10644,
         "previewTerms": [
           "apple",
           "banana",
@@ -1164,6 +1242,9 @@
         "language": "en",
         "meaningLanguage": "es",
         "group": "picture-words-household",
+        "coverPath": "picture-words-household-es-v1-cover.webp",
+        "coverSha256": "9e73cca5404ccc755a23550f4cecd6fd08f8d7b6c0fe79d77e243142c040501c",
+        "coverBytes": 7632,
         "previewTerms": [
           "bed",
           "chair",
@@ -1195,6 +1276,9 @@
         "language": "en",
         "meaningLanguage": "id",
         "group": "picture-words-household",
+        "coverPath": "picture-words-household-id-v1-cover.webp",
+        "coverSha256": "9e73cca5404ccc755a23550f4cecd6fd08f8d7b6c0fe79d77e243142c040501c",
+        "coverBytes": 7632,
         "previewTerms": [
           "bed",
           "chair",
@@ -1226,6 +1310,9 @@
         "language": "en",
         "meaningLanguage": "ja",
         "group": "picture-words-household",
+        "coverPath": "picture-words-household-ja-v1-cover.webp",
+        "coverSha256": "9e73cca5404ccc755a23550f4cecd6fd08f8d7b6c0fe79d77e243142c040501c",
+        "coverBytes": 7632,
         "previewTerms": [
           "bed",
           "chair",
@@ -1257,6 +1344,9 @@
         "language": "en",
         "meaningLanguage": "ko",
         "group": "picture-words-household",
+        "coverPath": "picture-words-household-ko-v1-cover.webp",
+        "coverSha256": "9e73cca5404ccc755a23550f4cecd6fd08f8d7b6c0fe79d77e243142c040501c",
+        "coverBytes": 7632,
         "previewTerms": [
           "bed",
           "chair",
@@ -1288,6 +1378,9 @@
         "language": "en",
         "meaningLanguage": "vi",
         "group": "picture-words-household",
+        "coverPath": "picture-words-household-vi-v1-cover.webp",
+        "coverSha256": "9e73cca5404ccc755a23550f4cecd6fd08f8d7b6c0fe79d77e243142c040501c",
+        "coverBytes": 7632,
         "previewTerms": [
           "bed",
           "chair",
@@ -1319,6 +1412,9 @@
         "language": "en",
         "meaningLanguage": "es",
         "group": "picture-words-jobs",
+        "coverPath": "picture-words-jobs-es-v1-cover.webp",
+        "coverSha256": "97d11f98213ceb11e3ef2e5243ea7da8d4a7c792c8987bf3acb9d80a9a12c863",
+        "coverBytes": 13884,
         "previewTerms": [
           "doctor",
           "teacher",
@@ -1350,6 +1446,9 @@
         "language": "en",
         "meaningLanguage": "id",
         "group": "picture-words-jobs",
+        "coverPath": "picture-words-jobs-id-v1-cover.webp",
+        "coverSha256": "97d11f98213ceb11e3ef2e5243ea7da8d4a7c792c8987bf3acb9d80a9a12c863",
+        "coverBytes": 13884,
         "previewTerms": [
           "doctor",
           "teacher",
@@ -1381,6 +1480,9 @@
         "language": "en",
         "meaningLanguage": "ja",
         "group": "picture-words-jobs",
+        "coverPath": "picture-words-jobs-ja-v1-cover.webp",
+        "coverSha256": "97d11f98213ceb11e3ef2e5243ea7da8d4a7c792c8987bf3acb9d80a9a12c863",
+        "coverBytes": 13884,
         "previewTerms": [
           "doctor",
           "teacher",
@@ -1412,6 +1514,9 @@
         "language": "en",
         "meaningLanguage": "ko",
         "group": "picture-words-jobs",
+        "coverPath": "picture-words-jobs-ko-v1-cover.webp",
+        "coverSha256": "97d11f98213ceb11e3ef2e5243ea7da8d4a7c792c8987bf3acb9d80a9a12c863",
+        "coverBytes": 13884,
         "previewTerms": [
           "doctor",
           "teacher",
@@ -1443,6 +1548,9 @@
         "language": "en",
         "meaningLanguage": "vi",
         "group": "picture-words-jobs",
+        "coverPath": "picture-words-jobs-vi-v1-cover.webp",
+        "coverSha256": "97d11f98213ceb11e3ef2e5243ea7da8d4a7c792c8987bf3acb9d80a9a12c863",
+        "coverBytes": 13884,
         "previewTerms": [
           "doctor",
           "teacher",
@@ -1474,6 +1582,9 @@
         "language": "en",
         "meaningLanguage": "es",
         "group": "picture-words-vehicles",
+        "coverPath": "picture-words-vehicles-es-v1-cover.webp",
+        "coverSha256": "3f7182db770f8cd23280d9dae99be525b872a5b615f8a8d2b5c6e3b78a825973",
+        "coverBytes": 8534,
         "previewTerms": [
           "bus",
           "train",
@@ -1505,6 +1616,9 @@
         "language": "en",
         "meaningLanguage": "id",
         "group": "picture-words-vehicles",
+        "coverPath": "picture-words-vehicles-id-v1-cover.webp",
+        "coverSha256": "3f7182db770f8cd23280d9dae99be525b872a5b615f8a8d2b5c6e3b78a825973",
+        "coverBytes": 8534,
         "previewTerms": [
           "bus",
           "train",
@@ -1536,6 +1650,9 @@
         "language": "en",
         "meaningLanguage": "ja",
         "group": "picture-words-vehicles",
+        "coverPath": "picture-words-vehicles-ja-v1-cover.webp",
+        "coverSha256": "3f7182db770f8cd23280d9dae99be525b872a5b615f8a8d2b5c6e3b78a825973",
+        "coverBytes": 8534,
         "previewTerms": [
           "bus",
           "train",
@@ -1567,6 +1684,9 @@
         "language": "en",
         "meaningLanguage": "ko",
         "group": "picture-words-vehicles",
+        "coverPath": "picture-words-vehicles-ko-v1-cover.webp",
+        "coverSha256": "3f7182db770f8cd23280d9dae99be525b872a5b615f8a8d2b5c6e3b78a825973",
+        "coverBytes": 8534,
         "previewTerms": [
           "bus",
           "train",
@@ -1598,6 +1718,9 @@
         "language": "en",
         "meaningLanguage": "vi",
         "group": "picture-words-vehicles",
+        "coverPath": "picture-words-vehicles-vi-v1-cover.webp",
+        "coverSha256": "3f7182db770f8cd23280d9dae99be525b872a5b615f8a8d2b5c6e3b78a825973",
+        "coverBytes": 8534,
         "previewTerms": [
           "bus",
           "train",
@@ -1619,7 +1742,9 @@
           "en": "The 1,250 words of the TOEIC Service List (Browne & Culligan, CC BY-SA 4.0) in 15 topics and 82 story scenes, with Vietnamese meanings, US IPA, linked examples and 308 extension words. Additions by Mindrop, also CC BY-SA 4.0.",
           "vi": "1.250 từ của TOEIC Service List (Browne & Culligan, CC BY-SA 4.0) chia theo 15 chủ đề và 82 cảnh truyện, kèm nghĩa tiếng Việt, IPA Anh-Mỹ, ví dụ nối mạch và 308 từ mở rộng. Phần bổ sung do Mindrop thêm, cùng giấy phép CC BY-SA 4.0."
         },
-        "price": 100,
+        "price": 5000,
+        "diamonds": 50,
+        "protected": true,
         "contentVersion": 3,
         "noteCount": 1558,
         "relationCount": 570,
@@ -1627,15 +1752,18 @@
         "packagePath": "toeic-tsl-v3.mindeck",
         "packageBytes": 253415,
         "packageSha256": "f34ec617a309a6f9f657ebd32371b4476cd871b1cf6ba01f40f2548ba97c023a",
+        "language": "en",
+        "meaningLanguage": "vi",
+        "group": "toeic-tsl",
+        "coverPath": "toeic-tsl-v3-cover.webp",
+        "coverSha256": "e01ccc2f31ab476519e71ce0188930498e0ef8b3240c77969adc1c38bfd4dd8c",
+        "coverBytes": 6788,
         "previewTerms": [
           "airport",
           "memo",
           "reservation",
           "vacation"
-        ],
-        "language": "en",
-        "meaningLanguage": "vi",
-        "group": "toeic-tsl"
+        ]
       },
       {
         "audience": "ADULT",
@@ -1664,6 +1792,9 @@
         "language": "en",
         "meaningLanguage": "es",
         "group": "toeic-tsl",
+        "coverPath": "toeic-tsl-es-v1-cover.webp",
+        "coverSha256": "e01ccc2f31ab476519e71ce0188930498e0ef8b3240c77969adc1c38bfd4dd8c",
+        "coverBytes": 6788,
         "previewTerms": [
           "airport",
           "memo",
@@ -1698,6 +1829,9 @@
         "language": "en",
         "meaningLanguage": "id",
         "group": "toeic-tsl",
+        "coverPath": "toeic-tsl-id-v1-cover.webp",
+        "coverSha256": "e01ccc2f31ab476519e71ce0188930498e0ef8b3240c77969adc1c38bfd4dd8c",
+        "coverBytes": 6788,
         "previewTerms": [
           "airport",
           "memo",
@@ -1732,6 +1866,9 @@
         "language": "en",
         "meaningLanguage": "ja",
         "group": "toeic-tsl",
+        "coverPath": "toeic-tsl-ja-v1-cover.webp",
+        "coverSha256": "e01ccc2f31ab476519e71ce0188930498e0ef8b3240c77969adc1c38bfd4dd8c",
+        "coverBytes": 6788,
         "previewTerms": [
           "airport",
           "memo",
@@ -1766,6 +1903,9 @@
         "language": "en",
         "meaningLanguage": "ko",
         "group": "toeic-tsl",
+        "coverPath": "toeic-tsl-ko-v1-cover.webp",
+        "coverSha256": "e01ccc2f31ab476519e71ce0188930498e0ef8b3240c77969adc1c38bfd4dd8c",
+        "coverBytes": 6788,
         "previewTerms": [
           "airport",
           "memo",
@@ -2957,5 +3097,5 @@
       }
     ]
   },
-  "signature": "3e678cf63e0953d9224ffd8cd6d77c11d5315ff118044ac0a5f252c3f18cd29cea07e2d13c453b405a4cdfb4d10fdcc82c76dd6d1fa9bd97b31b330b9344490f"
+  "signature": "f32d2d072b2d0ef272a90f8263633d86adb88e295a2a4698692f4399d2e6cb09fddff2e0ae01f5907185a51114c7c329275bfed2593f9e22227526aedefc3200"
 }
