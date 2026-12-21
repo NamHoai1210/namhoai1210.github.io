@@ -2,7 +2,7 @@
   "catalog": {
     "format": "mindrop-deck-catalog",
     "formatVersion": 3,
-    "publishedAt": "2026-12-21T05:49:15.212Z",
+    "publishedAt": "2026-12-21T05:56:22.079Z",
     "decks": [
       {
         "audience": "ADULT",
@@ -706,176 +706,6 @@
           "nose",
           "hand",
           "leg"
-        ]
-      },
-      {
-        "audience": "KID",
-        "ageLevel": "PRIMARY",
-        "category": "LANGUAGE",
-        "productId": "picture-words-colors-shapes-es",
-        "packageId": "mindrop-picture-words-colors-shapes-es",
-        "title": {
-          "en": "Picture Words: Colors and Shapes (Spanish meanings)",
-          "es": "Inglés con dibujos: colores y formas"
-        },
-        "description": {
-          "en": "20 words about colors and shapes for kids: see the picture and choose the English word, or hear the word and choose the picture. Meanings in Spanish, US IPA. Pictures: OpenMoji (CC BY-SA 4.0) and shapes drawn by Mindrop, credits: https://namhoai1210.github.io/decks/credits-picture-words.html"
-        },
-        "price": 0,
-        "contentVersion": 1,
-        "noteCount": 20,
-        "relationCount": 0,
-        "mediaBytes": 114376,
-        "packagePath": "picture-words-colors-shapes-es-v1.mindeck",
-        "packageBytes": 5908,
-        "packageSha256": "a1aea82ef6cef4a50a33e2bd3380b8498ea3a98e26e5531f76bbf7d2da75d95b",
-        "language": "en",
-        "meaningLanguage": "es",
-        "group": "picture-words-colors-shapes",
-        "coverPath": "picture-words-colors-shapes-es-v1-cover.webp",
-        "coverSha256": "c2fecae2525802216b38922f2467259e081220d869dfd633eac3f8b2fc90e794",
-        "coverBytes": 8762,
-        "previewTerms": [
-          "red",
-          "blue",
-          "circle",
-          "star"
-        ]
-      },
-      {
-        "audience": "KID",
-        "ageLevel": "PRIMARY",
-        "category": "LANGUAGE",
-        "productId": "picture-words-colors-shapes-id",
-        "packageId": "mindrop-picture-words-colors-shapes-id",
-        "title": {
-          "en": "Picture Words: Colors and Shapes (Indonesian meanings)",
-          "id": "Kata Bergambar Inggris: warna dan bentuk"
-        },
-        "description": {
-          "en": "20 words about colors and shapes for kids: see the picture and choose the English word, or hear the word and choose the picture. Meanings in Indonesian, US IPA. Pictures: OpenMoji (CC BY-SA 4.0) and shapes drawn by Mindrop, credits: https://namhoai1210.github.io/decks/credits-picture-words.html"
-        },
-        "price": 0,
-        "contentVersion": 1,
-        "noteCount": 20,
-        "relationCount": 0,
-        "mediaBytes": 114376,
-        "packagePath": "picture-words-colors-shapes-id-v1.mindeck",
-        "packageBytes": 5908,
-        "packageSha256": "946f1c870a8d03ddfb8bffefde022178d804bca4e6b7cf8446e6092100072ec9",
-        "language": "en",
-        "meaningLanguage": "id",
-        "group": "picture-words-colors-shapes",
-        "coverPath": "picture-words-colors-shapes-id-v1-cover.webp",
-        "coverSha256": "c2fecae2525802216b38922f2467259e081220d869dfd633eac3f8b2fc90e794",
-        "coverBytes": 8762,
-        "previewTerms": [
-          "red",
-          "blue",
-          "circle",
-          "star"
-        ]
-      },
-      {
-        "audience": "KID",
-        "ageLevel": "PRIMARY",
-        "category": "LANGUAGE",
-        "productId": "picture-words-colors-shapes-ja",
-        "packageId": "mindrop-picture-words-colors-shapes-ja",
-        "title": {
-          "en": "Picture Words: Colors and Shapes (Japanese meanings)",
-          "ja": "えいごのことば: いろとかたち"
-        },
-        "description": {
-          "en": "20 words about colors and shapes for kids: see the picture and choose the English word, or hear the word and choose the picture. Meanings in Japanese, US IPA. Pictures: OpenMoji (CC BY-SA 4.0) and shapes drawn by Mindrop, credits: https://namhoai1210.github.io/decks/credits-picture-words.html"
-        },
-        "price": 0,
-        "contentVersion": 1,
-        "noteCount": 20,
-        "relationCount": 0,
-        "mediaBytes": 114376,
-        "packagePath": "picture-words-colors-shapes-ja-v1.mindeck",
-        "packageBytes": 6036,
-        "packageSha256": "8ef054f8778b6512b05c22adfb2b9dbdde8da89917150d46195b499d4ecfaa8c",
-        "language": "en",
-        "meaningLanguage": "ja",
-        "group": "picture-words-colors-shapes",
-        "coverPath": "picture-words-colors-shapes-ja-v1-cover.webp",
-        "coverSha256": "c2fecae2525802216b38922f2467259e081220d869dfd633eac3f8b2fc90e794",
-        "coverBytes": 8762,
-        "previewTerms": [
-          "red",
-          "blue",
-          "circle",
-          "star"
-        ]
-      },
-      {
-        "audience": "KID",
-        "ageLevel": "PRIMARY",
-        "category": "LANGUAGE",
-        "productId": "picture-words-colors-shapes-ko",
-        "packageId": "mindrop-picture-words-colors-shapes-ko",
-        "title": {
-          "en": "Picture Words: Colors and Shapes (Korean meanings)",
-          "ko": "그림 영어 단어: 색깔과 모양"
-        },
-        "description": {
-          "en": "20 words about colors and shapes for kids: see the picture and choose the English word, or hear the word and choose the picture. Meanings in Korean, US IPA. Pictures: OpenMoji (CC BY-SA 4.0) and shapes drawn by Mindrop, credits: https://namhoai1210.github.io/decks/credits-picture-words.html"
-        },
-        "price": 0,
-        "contentVersion": 1,
-        "noteCount": 20,
-        "relationCount": 0,
-        "mediaBytes": 114376,
-        "packagePath": "picture-words-colors-shapes-ko-v1.mindeck",
-        "packageBytes": 6027,
-        "packageSha256": "43d88ee62d955c8b5c9ffa212cb9cd0a4a59cb1fdce209410ddf99f9d554225a",
-        "language": "en",
-        "meaningLanguage": "ko",
-        "group": "picture-words-colors-shapes",
-        "coverPath": "picture-words-colors-shapes-ko-v1-cover.webp",
-        "coverSha256": "c2fecae2525802216b38922f2467259e081220d869dfd633eac3f8b2fc90e794",
-        "coverBytes": 8762,
-        "previewTerms": [
-          "red",
-          "blue",
-          "circle",
-          "star"
-        ]
-      },
-      {
-        "audience": "KID",
-        "ageLevel": "PRIMARY",
-        "category": "LANGUAGE",
-        "productId": "picture-words-colors-shapes-vi",
-        "packageId": "mindrop-picture-words-colors-shapes-vi",
-        "title": {
-          "en": "Picture Words: Colors and Shapes (Vietnamese meanings)",
-          "vi": "Từ tiếng Anh qua hình: màu sắc và hình khối"
-        },
-        "description": {
-          "en": "20 words about colors and shapes for kids: see the picture and choose the English word, or hear the word and choose the picture. Meanings in Vietnamese, US IPA. Pictures: OpenMoji (CC BY-SA 4.0) and shapes drawn by Mindrop, credits: https://namhoai1210.github.io/decks/credits-picture-words.html"
-        },
-        "price": 0,
-        "contentVersion": 1,
-        "noteCount": 20,
-        "relationCount": 0,
-        "mediaBytes": 114376,
-        "packagePath": "picture-words-colors-shapes-vi-v1.mindeck",
-        "packageBytes": 6008,
-        "packageSha256": "e95ea9f08082a15dc5861954a6d51eb254cc0b97bdee540231f9e96f908e6b94",
-        "language": "en",
-        "meaningLanguage": "vi",
-        "group": "picture-words-colors-shapes",
-        "coverPath": "picture-words-colors-shapes-vi-v1-cover.webp",
-        "coverSha256": "c2fecae2525802216b38922f2467259e081220d869dfd633eac3f8b2fc90e794",
-        "coverBytes": 8762,
-        "previewTerms": [
-          "red",
-          "blue",
-          "circle",
-          "star"
         ]
       },
       {
@@ -2671,33 +2501,6 @@
         ]
       },
       {
-        "path": "media/86258ed4bc6b8a84e0f63ad8b98b9cea691b0275af36ca16a4653a5e127a2e39.zip",
-        "bytes": 118678,
-        "sha256": "86258ed4bc6b8a84e0f63ad8b98b9cea691b0275af36ca16a4653a5e127a2e39",
-        "media": [
-          "eeeb2d8f6b6b91ca823b9fdee0f5e2afa7e5165d3fc356cde863790d9eed575c",
-          "c9267e2de8f0f850955cf99c537caf22105f30d94b505bdb7139e8b956f74b43",
-          "580ac786abc4c4fbb772d3ba2e67a59f86a4bfc1217cbce83900f94ccc6aadaf",
-          "ff3ff649615ad1d2a50fe4df1a5da8320a4ab41cf9a3e5bfbb26e54665984f7c",
-          "f84949f848e2274d9c424a59b02e02f6a052eff9ced46d32417d05ce891fcc55",
-          "e6d4d9bc8b048dcd3d00d57d63d47f4f89f2ca044dbbac72c569099187dbb1cc",
-          "721f1eb1c37edff1ffdfd10bfaac37a0660721b06ccded4030679a8121e7c383",
-          "c7964429f57694a86a446f91d24cc74de9d28bb66e2a99ab3ec370ebd9964ebb",
-          "8d9ef064ffb93c06c56f3b36bf57f4cd375962391d775251b90dda04147d0ba4",
-          "26026b397f4544824a1eb972f55d2ba8d38552547bb7c7efebde5ebc3ceef984",
-          "9d28337c9ca5d07798debffc552e84dff34fc7e2d20504a6bc65539c9657ad11",
-          "f8f95a39144770bcc5decaca2a73e0cc0bf1743cf888c05bd375d2df25626534",
-          "887cd21cf7f245fd79bce2ee44110cc0c60b0b2b55d5e09d44df6e38a3cff349",
-          "fbb144f99bda7c3c851dba58efe6dd2f352f358d0dfd3f58c0fb8692ed0edb85",
-          "bc59d0c79972959787b53f07c231634722582f7b2b3c7e7176eb0b0e466900a7",
-          "13aef70223197b98dcf7ac8fd53efa97571a2bacbf332df30274e99c12f0b0f3",
-          "987f302aa1399bb64c773da5e8406d9222e946a941d71d4181933b22133d9714",
-          "3ff7b7d09cb64f27e6df3113cc9765ee809d4653f1afe356e5de38a4620ee4d3",
-          "238897da5b82d9e927a9091d8cb4fcb0c66c367a046b7e1a6ef31172fac7f79c",
-          "5353998f8339604bd2982fa501d8179a73814cdb58d1ddc7c2253f4baa6f96d3"
-        ]
-      },
-      {
         "path": "media/a40fbe381001d38d564433724188d0606d809ca10515bcc7ec23d5ea710a6aa7.zip",
         "bytes": 320586,
         "sha256": "a40fbe381001d38d564433724188d0606d809ca10515bcc7ec23d5ea710a6aa7",
@@ -2736,54 +2539,6 @@
           "2b22bb4a17cb87a4286a036cd6c0c4de30f1cf71fc227cd533098de62848c405",
           "0574d5905d68fc0307c164bcf6f9d546dae4d298bca9426215b48f8a3684542d",
           "f21223ff7e945509011b483c87c2bd7f6b69af61a16658eada30a27c766496bb"
-        ]
-      },
-      {
-        "path": "media/c431db1cec48110d26274bc26ccf2675c418aa096bc807e453a7990ffd198e7c.zip",
-        "bytes": 1565098,
-        "sha256": "c431db1cec48110d26274bc26ccf2675c418aa096bc807e453a7990ffd198e7c",
-        "media": [
-          "e26a459200b15a186b83a3a2878445bcf483d822fa23da9ccdb317d19f73405c",
-          "52409ecce464402e78158ea4c34844cc9ce4450abfea223163d06bdab9b4fcd9",
-          "ad897dc1c7f9de675c99febd274100f76557d516da6899758d3decb5d41c5a75",
-          "d4befdc5335a72a144db8c78a474f6d0d1d162b0c76f79ff4b8e5e5170df78ed",
-          "4cbbb804f2c1dd57b71ae2576a2fe5f2c294a14f0dc9b15f2a3b3a22ebd4f937",
-          "903079894652620bb471a444714c9b3e81113e5363e6f47de6f316e75ae44cda",
-          "465465932add09bbb9a0b42cbad9bbe975219a6ca7deb93e6069f0a69c1ba5fa",
-          "85cbaff7790857c116973c0ea8550d5896b47072ad800a276dca2b4b203a10a0",
-          "cfd20e90119ba3ba0c2db639f98a308da058a9edd68f1dad32f71ba21f359ebb",
-          "7b2adde6a30ac90cc99e5e45937a5f21f45d67a23fe54053076f56242f685e1e",
-          "ea2534f8d9dad2548ffa5009bdec06e56216a91d2b99aad2a78220f47c613dec",
-          "597d017fd2f8ba3a12ceb3954023bc93501bea4f8515b12cf3e290aa9adc3711",
-          "b7e5c3bedb0b80b0f7580826e927839b206b65386d15351d2ceeffa33340d8e7",
-          "779059b18d8a4ff02d6d9f723cc8b9549ca412fd752150e11e4b05f59f6f3c41",
-          "084dff8d5232cf57a7a5a1bbc9b12634da1228fdc4cddc74f1029f40dc2bd729",
-          "6ea4ce638e4bea672a1b1ab7d938f3b99678c8ab6e1a464ffca0356a5cda3746",
-          "b840e82e7214a54920f079bef81bd6043df4de889d67b812cdfc9fd36e99b93c",
-          "b9a5d8dcac55c3135fb95f4d84991aac7d71d6c801473c4e78eccf0811229d60",
-          "af5ddef1945a2f78e20376980de0a47efee4a8e8a9214496f4c936629e7094d7",
-          "ea72e0f6eef0fe3865114096fc3219c1c463a12d4a70455a3d4f8063aa95d3cd",
-          "3b73ad8d09400d08947500c7d3c16b50eca9d980b95bb577d8bfa9a8bb809f79",
-          "8df5dd38610bb7056b45da8428c6d94039f24cae4af04350360945846f11bb64",
-          "938c1f651af85fe90eb6740cbe2b438bdcd9cf842bb929a78bcccd530e856fb5",
-          "b3eb62650542287092ce98d9a0bc40a677ab25e8385eb4305b2c3bc189330561",
-          "7d3216000817b8453ea4afdc25a42894b219990d426008662436f898fdf52676",
-          "fe2eec3437b33d191e2a836ecad2d08ba9a10a92fae129c68f1fb31f622e1cd0",
-          "517c8d396a8b93c564ff8dffa8aad4a3af0a0cd22e5c6c304eb87ce10808338e",
-          "4e1e99daa68ec858ef9d240c947ebf14a580847266256e388085e0ac7f830d19",
-          "2c98d0e5710ab6a30aa3022ecb6c2e94a5f93c5585a8ab474f9449a0c7b2c055",
-          "3962ed93049317317e383b86585ec8661f955fb3f3d9be4feabf3e7a79a525f6",
-          "22e4dfa4c5dffb098b4b116f3f15677f08e82e2263cb3b14cdc9a2d4be56ec72",
-          "bae746265a5397b51348ed2c7988d27b0037d0cfb8989d25ecee9116e8db6b51",
-          "29602c0951ae0f005f01271c0bf190195762f70296f40dc343e2a8d20c759cbd",
-          "ca7c1aef9f69fa930e74b9cbbca0b065b0f9b245e963817602f1d38adb2b94bc",
-          "9208f87a2a163f6db1826938c83437adb4244cf112afbcb27f3264b2557edd0e",
-          "3581cba9b69aeb2366ff1aa2ac742f878c8815348837f08b1ee4727547ddfe4e",
-          "32e04883847276086cd809c94d5e243fbdf240a04bdce3468afcb46076100909",
-          "0e0b2c7fef2f9b29926a3bc02eb3e0e6659f23d9d5bf372fa6785887c9d38628",
-          "1377f11bb326b3cbf249823a46882bad887f10417d3668daa255bb2a0651c39b",
-          "55a5a10b8e33262a06baea46408171ac8921e2802b7d50554dc070b8a4ef5617",
-          "8e933bda0514f8f619132407a2cd08fe34c749cd26f99210d5613938aea7d2d9"
         ]
       },
       {
@@ -2914,5 +2669,5 @@
       }
     ]
   },
-  "signature": "9a0fbb665ed2578c983678096a5ce504aafb9ff83e242a5a3cd8a7e7e751e12acbd0f2ca994e5b2e3704a950c0b014e7a0604108f5e21bad374abba7b4912903"
+  "signature": "2311184f0b1aa09bcb8c2c7f94d96fb33af9e7db3892f7e49b6b2db735bfa9095b3932183e6fa03c22d4aa035cb0cabc78a78d3d68db58267110ee4e3b7edb0f"
 }
